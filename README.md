@@ -1,10 +1,10 @@
-# Python Web Development 🐍
+# Python Web Development
 
 Welcome to my Python Web Development learning repository!
 
 This repository contains my Python learning journey, starting from the basics and gradually moving towards web development.
 
-## 📚 Learning Roadmap
+## Learning Roadmap
 
 1. Python Fundamentals
 2. Data Types
@@ -20,7 +20,7 @@ This repository contains my Python learning journey, starting from the basics an
 12. Web Development with Flask / Django
 13. REST APIs
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Python-Web-Development/
@@ -31,7 +31,7 @@ Python-Web-Development/
 └── README.md
 ```
 
-## 🐍 First Program: Python Data Types
+## First Program: Python Data Types
 
 The first Python file covers the fundamental built-in data types:
 
@@ -46,7 +46,7 @@ The first Python file covers the fundamental built-in data types:
 - **dict** – Key-value pairs
 - **NoneType** – Represents the absence of a value
 
-## 🎯 Objective
+## Objective
 
 To build a strong foundation in Python programming before moving towards backend development and frameworks like Flask and Django.
 
