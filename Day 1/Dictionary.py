@@ -59,7 +59,7 @@ lst3=[]
 lst3=list(d.items())
 print(lst3)
 
-
+# frequency of elements in the sentence
 line="A futures contract is a derivative but the futures exchange doesn't call them derivatives they call them futures"
 l=line.split(" ")
 print(l)
